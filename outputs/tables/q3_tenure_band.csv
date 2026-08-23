@@ -1,0 +1,5 @@
+tenure_band,subscribers,churn_rate_pct
+0-5 months,3253,52.9
+6-11 months,2851,48.8
+12-23 months,3749,44.1
+24+ months,5147,30.0

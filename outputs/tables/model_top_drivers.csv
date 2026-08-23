@@ -1,0 +1,10 @@
+feature,coefficient
+contract_type_2 Year,-0.74
+contract_type_Month-to-month,0.683
+tenure_months,-0.551
+num_complaints,0.347
+plan_type_Postpaid,-0.303
+contract_type_1 Year,-0.287
+monthly_charges,0.193
+plan_type_Prepaid,-0.041
+data_usage_gb,0.001

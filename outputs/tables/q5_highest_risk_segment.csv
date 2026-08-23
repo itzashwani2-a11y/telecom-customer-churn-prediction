@@ -1,0 +1,7 @@
+contract_type,complaint_group,subscribers,churn_rate_pct
+Month-to-month,2+ complaints,3035,65.4
+Month-to-month,0-1 complaints,4421,52.3
+1 Year,2+ complaints,389,43.4
+2 Year,2+ complaints,276,33.0
+1 Year,0-1 complaints,4066,29.2
+2 Year,0-1 complaints,2813,20.0
